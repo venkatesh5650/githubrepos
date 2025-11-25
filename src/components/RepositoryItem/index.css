@@ -1,0 +1,38 @@
+/* Write your CSS here */
+.repoContainer {
+  text-align: center;
+  padding: 20px;
+}
+
+@media (min-width: 768px) {
+  .repoContainer {
+    padding: 20px;
+    width: 300px;
+    background-color: #f8f8ff;
+    border-radius: 10px;
+    margin-bottom: 20px;
+  }
+  .avatarImg {
+    height: 120px;
+    width: 120px;
+  }
+  .repoName {
+    font-size: 25px;
+    font-weight: 600;
+    color: #e73959;
+  }
+  counts {
+    color: #1e293b;
+    font-size: 20px;
+  }
+  .contentContainer {
+    display: flex;
+    align-items: center;
+    margin-left: 35px;
+  }
+  .icon {
+    height: 30px;
+    width: 30px;
+    margin-right: 10px;
+  }
+}

@@ -1,0 +1,58 @@
+/* Write your CSS here */
+.bgContainer {
+  min-height: 100vh;
+  padding: 30px;
+  padding-left: 200px;
+  padding-right: 200px;
+}
+.mainHeading {
+  font-size: 40px;
+  font-family: Lobster;
+  font-weight: 700;
+  text-align: center;
+}
+.tabsContainer {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+@media (min-width: 768px) {
+  .bgContainer {
+    min-height: 100vh;
+    padding: 30px;
+    padding-left: 200px;
+    padding-right: 200px;
+  }
+  .mainHeading {
+    font-size: 50px;
+    font-family: Lobster;
+    font-weight: 700;
+    text-align: center;
+  }
+  .tabsContainer {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin-bottom: 30px;
+  }
+  .allCardsContainer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+  }
+  .failureText {
+    font-size: 40px;
+    font-weight: 700;
+    color: black;
+     margin-left: 230px;
+  }
+  .failureImg {
+    height: 400px;
+    width: 600px;
+    margin-left: 180px;
+  }
+  .loaderContainer {
+    text-align: center;
+  }
+}
